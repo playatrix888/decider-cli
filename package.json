@@ -1,0 +1,39 @@
+{
+  "name": "decider-cli",
+  "version": "1.0.0",
+  "description": "A terminal-based decision helper with weighted randomization and dramatic reveals",
+  "main": "index.js",
+  "bin": {
+    "decide": "./index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "test": "tsx src/cli.ts decide pizza sushi tacos"
+  },
+  "keywords": [
+    "cli",
+    "decision",
+    "random",
+    "terminal",
+    "helper"
+  ],
+  "author": "GAMBLEG",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "conf": "^12.0.0",
+    "inquirer": "^8.2.6"
+  },
+  "devDependencies": {
+    "@types/conf": "^2.1.0",
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
